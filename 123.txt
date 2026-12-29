@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14532d">
+<meta name="description" content="Anderson Material de Construção e Premoldados — materiais para sua obra em Canindé de São Francisco.">
+<title>Anderson | Material de Construção e Premoldados</title>
+<style>
+:root{--green:#14532d;--green2:#15803d;--lime:#a3e635;--ink:#17231b;--muted:#556359;--paper:#f5f8f4;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{background:var(--white);position:sticky;top:0;z-index:20;box-shadow:0 2px 14px #102b1712}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:13px 0}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;color:var(--green);font-size:1.15rem;line-height:1.05}
+.brand-mark{width:45px;height:45px;border-radius:12px;background:var(--green);display:grid;place-items:center;color:white;font-size:25px}
+.brand small{display:block;font-size:.61rem;letter-spacing:.08em;color:#55705d;margin-top:5px}
+nav{display:flex;gap:22px;font-weight:700;font-size:.94rem}
+nav a:hover,nav a:focus-visible{color:var(--green2)}
+.menu{display:none;background:none;border:0;font-size:1.6rem;color:var(--green);cursor:pointer}
+.hero{background:linear-gradient(120deg,#0c3820ed,#176334e8),linear-gradient(45deg,#164e2b,#277d43);color:white;padding:74px 0 68px;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:360px;height:360px;border:55px solid #ffffff12;border-radius:50%;right:-90px;top:-130px}
+.hero-inner{position:relative;z-index:1;max-width:720px}.eyebrow{color:#d9f99d;text-transform:uppercase;letter-spacing:.15em;font-weight:800;font-size:.8rem}
+h1{font-size:clamp(2.3rem,5.6vw,4.3rem);line-height:1.03;margin:16px 0}.hero p{font-size:1.1rem;color:#e7f3e9;max-width:600px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:9px;font-weight:800;border:2px solid transparent;cursor:pointer;font-size:.93rem}
+.btn-primary{background:var(--lime);color:#17351f}.btn-outline{border-color:#ffffffa8;color:white}.btn:hover{transform:translateY(-1px)}
+section{padding:64px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 30px}.section-head h2{font-size:clamp(1.75rem,3.8vw,2.4rem);color:var(--green);margin:0 0 8px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{background:white;border:1px solid #e4ebe4;border-radius:15px;padding:22px;box-shadow:0 8px 24px #153b1c08}
+.tile-icon{width:48px;height:48px;border-radius:12px;background:#eaf6e9;display:grid;place-items:center;font-size:25px;margin-bottom:12px}
+.tile h3{margin:4px 0 6px;color:var(--green)}.tile p{margin:0;color:var(--muted);font-size:.94rem}
+.products{background:#edf4ed}
+.toolbar{display:flex;flex-direction:column;gap:12px;margin-bottom:22px;background:white;padding:16px;border-radius:14px;border:1px solid #dce6dc}
+.search-box{position:relative;display:flex;align-items:center;gap:8px;width:100%}
+.search-icon{position:absolute;left:14px;color:var(--muted);pointer-events:none;font-size:1rem}
+.search-box input{width:100%;padding:12px 74px 12px 40px;border:1.5px solid #bfd2bf;border-radius:10px;font-size:.96rem;color:var(--ink);background:#f9fcf9}
+.search-box input:focus{outline:none;border-color:var(--green2);background:#fff;box-shadow:0 0 0 3px #15803d22}
+.search-clear{position:absolute;right:8px;border:0;background:#e7f1e7;color:var(--green);font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:7px;cursor:pointer;display:none}
+.search-clear.visible{display:inline-flex}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid #cfe0cf;background:#f4f9f4;color:var(--green);padding:8px 13px;border-radius:999px;font-weight:700;font-size:.84rem;cursor:pointer}
+.chip.active{background:var(--green);color:white;border-color:var(--green)}
+.catalog-meta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:16px;font-size:.9rem;color:var(--muted)}
+.catalog-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.product{background:white;border:1px solid #e4ebe4;border-radius:14px;overflow:hidden;box-shadow:0 6px 18px #153b1c07;display:flex;flex-direction:column}
+.product-thumb{height:142px;background:#f2f7f2;border-bottom:1px solid #e6eee6;display:flex;align-items:center;justify-content:center;padding:10px}
+.product-thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.product-body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:7px;flex:1}
+.tag{align-self:flex-start;font-size:.7rem;font-weight:800;color:var(--green2);background:#e7f5e8;border-radius:99px;padding:3px 9px}
+.product h3{margin:0;color:var(--ink);font-size:.94rem;line-height:1.3}
+.brand-line{font-size:.79rem;color:var(--muted);font-weight:700}
+.price{font-size:1.16rem;font-weight:900;color:var(--green);margin-top:auto;padding-top:4px}
+.card-actions{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:4px}
+.btn-sm{padding:9px 10px;font-size:.83rem;border-radius:8px;font-weight:800;background:var(--green);color:white;border:0;cursor:pointer;text-align:center}
+.btn-add{padding:9px 10px;font-size:.83rem;border-radius:8px;font-weight:800;background:#eaf6e9;color:var(--green);border:1px solid #b9d8ba;cursor:pointer}
+.quote-bar{position:sticky;bottom:14px;z-index:15;margin-top:24px;background:#123d24;color:white;padding:14px 18px;border-radius:14px;display:none;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;box-shadow:0 12px 28px #0b281755}
+.quote-bar.visible{display:flex}
+.quote-bar strong{color:var(--lime)}
+.quote-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn-clear{background:transparent;color:#e7f3e9;border:1px solid #ffffff66;padding:9px 14px;border-radius:8px;font-weight:700;cursor:pointer}
+.notice{font-size:.84rem;color:#556359;text-align:center;margin-top:18px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}.about-panel{background:var(--green);color:white;padding:32px;border-radius:18px}.about-panel strong{display:block;font-size:1.3rem;color:#d9f99d;margin-bottom:8px}.about-panel p{color:#e7f3e9;margin:0 0 20px}.about h2{color:var(--green);font-size:2rem;line-height:1.1}.about p{color:var(--muted)}
+.contact{background:#123d24;color:white}.contact .section-head h2{color:white}.contact .section-head p{color:#d6e6d8}.contact-box{max-width:720px;margin:auto;text-align:center;background:#ffffff0d;border:1px solid #ffffff25;padding:28px;border-radius:16px}.contact-box p{color:#e1eee3}.contact .btn{background:var(--lime);color:#17351f;margin-top:8px}
+footer{background:#0b2817;color:#c8d8cc;padding:24px 0;font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:1020px){.catalog-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){
+  nav{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:18px 5%;flex-direction:column;box-shadow:0 8px 15px #0001}
+  nav.open{display:flex}
+  .menu{display:block}
+  .grid,.catalog-grid{grid-template-columns:1fr 1fr}
+  .about{grid-template-columns:1fr}
+}
+@media(max-width:480px){.grid,.catalog-grid{grid-template-columns:1fr}.brand{font-size:1rem}.brand-mark{width:40px;height:40px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HardwareStore",
+  "name": "Anderson Material de Construção e Premoldados",
+  "telephone": "+55-79-9989-6670",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua do Cemitério, 27 – Da Olaria",
+    "addressLocality": "Canindé de São Francisco",
+    "addressRegion": "SE",
+    "addressCountry": "BR"
+  }
+}
+</script>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">⌂</span><span>ANDERSON<small>MATERIAL DE CONSTRUÇÃO E PREMOLDADOS</small></span></a>
+<button class="menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">☰</button>
+<nav id="main-nav" aria-label="Navegação principal"><a href="#inicio">Início</a><a href="#categorias">Categorias</a><a href="#catalogo">Catálogo</a><a href="#sobre">A loja</a><a href="#contato">Contato</a></nav>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap hero-inner">
+<div class="eyebrow">Sua obra começa aqui</div>
+<h1>O que você precisa para construir, está aqui.</h1>
+<p>Materiais de construção, ferramentas, iluminação, louças, móveis de aço e premoldados em Canindé de São Francisco – SE.</p>
+<div class="actions"><a class="btn btn-primary" href="#catalogo">Ver catálogo</a><a class="btn btn-outline" href="#contato">Falar com a loja</a></div>
+</div></section>
+
+<section id="categorias"><div class="wrap">
+<div class="section-head"><h2>Encontre o que precisa</h2><p>Navegue pelas principais linhas disponíveis no catálogo da loja.</p></div>
+<div class="grid">
+<article class="tile"><div class="tile-icon" aria-hidden="true">🛠️</div><h3>Ferramentas e elétrica</h3><p>Esmerilhadeiras, parafusadeiras, serras mármore, arcos de serra e alicates.</p></article>
+<article class="tile"><div class="tile-icon" aria-hidden="true">🚿</div><h3>Banheiro, louças e móveis</h3><p>Vasos acoplados, assentos, duchas, torneiras, kits de acessórios e armários de aço.</p></article>
+<article class="tile"><div class="tile-icon" aria-hidden="true">🧱</div><h3>Básicos e impermeabilização</h3><p>Argamassas, aditivos, adesivos, vedação, iluminação LED, EPIs e mangueiras.</p></article>
+</div></div></section>
+
+<section class="products" id="catalogo"><div class="wrap">
+<div class="section-head"><h2>Catálogo de produtos</h2><p>Pesquise por nome, marca ou voltagem, filtre por categoria e monte seu orçamento no WhatsApp.</p></div>
+
+<div class="toolbar">
+  <div class="search-box">
+    <label for="search" class="sr-only">Pesquisar produtos no catálogo</label>
+    <span class="search-icon" aria-hidden="true">🔍</span>
+    <input id="search" type="search" placeholder="Pesquisar produto, marca, voltagem ou tamanho (ex.: Bosch, LED, Celite)..." autocomplete="off">
+    <button id="search-clear" class="search-clear" type="button" aria-label="Limpar pesquisa">Limpar</button>
+  </div>
+  <div class="filters" id="filters" role="group" aria-label="Filtrar por categoria"></div>
+</div>
+
+<div class="catalog-meta">
+  <span id="count">Carregando itens...</span>
+  <span>Valores sujeitos a confirmação de estoque na loja</span>
+</div>
+
+<div class="catalog-grid" id="catalog-grid"></div>
+
+<div class="quote-bar" id="quote-bar">
+  <div>
+    <strong id="quote-count">0 itens</strong> selecionados · Estimativa: <strong id="quote-total">R$ 0,00</strong>
+  </div>
+  <div class="quote-actions">
+    <button class="btn-clear" type="button" id="quote-clear">Limpar</button>
+    <a class="btn btn-primary" id="quote-send" target="_blank" rel="noopener">Enviar orçamento no WhatsApp</a>
+  </div>
+</div>
+
+<p class="notice">As miniaturas atuais são ilustrações vetoriais por categoria; para fotos exatas de cada SKU, basta preencher o campo <code>img</code> em <code>PRODUCTS</code>.</p>
+</div></section>
+
+<section id="sobre"><div class="wrap about">
+<div><span class="eyebrow" style="color:#15803d">Anderson</span><h2>Construindo junto com você.</h2><p>A Anderson Material de Construção e Premoldados atende quem está construindo ou reformando. Entre em contato para tirar dúvidas, consultar produtos e solicitar um orçamento.</p></div>
+<div class="about-panel"><strong>Atendimento direto</strong><p>Conte para nossa equipe o que você precisa. Vamos ajudar você a encontrar a melhor opção para sua obra.</p><a class="btn btn-primary" href="#contato">Solicitar orçamento</a></div>
+</div></section>
+
+<section class="contact" id="contato"><div class="wrap">
+<div class="section-head"><h2>Vamos conversar sobre sua obra?</h2><p>Entre em contato para consultar produtos, disponibilidade e orçamento.</p></div>
+<div class="contact-box"><h3>Anderson Material de Construção e Premoldados</h3><p>Rua do Cemitério, 27 – Da Olaria, Canindé de São Francisco – SE</p><p>WhatsApp: +55 (79) 9989-6670</p><a class="btn" href="https://wa.me/557999896670?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot"><span>© <span id="year"></span> Anderson Material de Construção e Premoldados.</span><span>Canindé de São Francisco – SE</span></div></footer>
+
+<script>
+const PHONE = "557999896670";
+
+function svgThumb(emoji, label, bg1, bg2) {
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${bg1}"/><stop offset="100%" stop-color="${bg2}"/></linearGradient></defs>
+    <rect width="320" height="200" rx="14" fill="url(#g)"/>
+    <text x="160" y="96" text-anchor="middle" font-size="60" font-family="Arial,sans-serif">${emoji}</text>
+    <text x="160" y="156" text-anchor="middle" font-size="16" font-weight="700" fill="#14532d" font-family="Arial,sans-serif">${label}</text>
+  </svg>`;
+  return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+}
+
+const CATEGORY_THUMBS = {
+  "Ferramentas": svgThumb("🛠️", "FERRAMENTAS", "#e6f2e8", "#f7fbf7"),
+  "Iluminação": svgThumb("💡", "ILUMINAÇÃO LED", "#fef9c3", "#f7fee7"),
+  "Banheiro e Louças": svgThumb("🚿", "LOUÇAS E METAIS", "#e0f2fe", "#f0fdf4"),
+  "Móveis de Aço": svgThumb("🗄️", "MÓVEIS DE AÇO", "#e2e8f0", "#f8fafc"),
+  "Básicos e Impermeabilização": svgThumb("🧱", "OBRA E IMPERMEAB.", "#ffedd5", "#f5f8f4"),
+  "EPI e Utilidades": svgThumb("🪖", "EPI E UTILIDADES", "#dcfce7", "#f0fdf4")
+};
+
+function itemThumb(category, name) {
+  const n = name.toUpperCase();
+  if (n.includes("CAPACETE")) return svgThumb("🪖", "CAPACETE EPI", "#fef3c7", "#f5f8f4");
+  if (n.includes("BOTINA")) return svgThumb("🥾", "BOTINA SEGURANÇA", "#e7e5e4", "#f5f8f4");
+  if (n.includes("COPO")) return svgThumb("🥤", "COPO TÉRMICO", "#e0f2fe", "#f8fafc");
+  if (n.includes("MANG")) return svgThumb("〰️", "MANGUEIRA", "#dcfce7", "#ecfeff");
+  if (n.includes("DUCHA")) return svgThumb("🚿", "DUCHA", "#e0f2fe", "#f0fdf4");
+  if (n.includes("VASO")) return svgThumb("🚽", "VASO ACOPLADO", "#f1f5f9", "#ffffff");
+  if (n.includes("ASSENTO")) return svgThumb("🪑", "ASSENTO SANITÁRIO", "#ecfdf5", "#ffffff");
+  if (n.includes("PAINEL LED")) return svgThumb("🔲", "PAINEL LED", "#fef9c3", "#f8fafc");
+  if (n.includes("LAMP LED")) return svgThumb("💡", "LÂMPADA LED", "#fef08a", "#f7fee7");
+  if (n.includes("ARMARIO")) return svgThumb("🗄️", "ARMÁRIO DE AÇO", "#e2e8f0", "#f8fafc");
+  if (n.includes("ARGAMASSA")) return svgThumb("🧱", "ARGAMASSA", "#fed7aa", "#f5f8f4");
+  if (n.includes("IMPERMEAB") || n.includes("ADITIVO") || n.includes("SILICONE")) return svgThumb("🧪", "IMPERMEABILIZANTE", "#dbeafe", "#f5f8f4");
+  return CATEGORY_THUMBS[category] || svgThumb("📦", "PRODUTO", "#e6f2e8", "#ffffff");
+}
+
+const PRODUCTS = [
+  ["Ferramentas","ESMERILHAD. ANG. GWS700 127V","BOSCH",420,""],
+  ["Ferramentas","ESMERILHAD. ANG. 4.1/2\" 620W 127V","STANLEY",335,""],
+  ["Ferramentas","ESMERILHAD. 4.1/2\" 18V S/BAT IEV1808","VONDER",550,""],
+  ["EPI e Utilidades","CAPACETE CONSTRUCAO BRAN","PLASTCOR",20,""],
+  ["Banheiro e Louças","DUCHA FRIA 20X20 QUAD CROMADA","REAL METAIS",205,""],
+  ["Banheiro e Louças","DUCHA ADVANCED TURBO 127V/5500W","LORENZE",359,""],
+  ["Banheiro e Louças","DUCHA ELET FAMINHO 220V-6800W BRAN","FAME",85,""],
+  ["EPI e Utilidades","MANG JARDIM ULTRAFORTE AZUL 1/2\"","VIQUA",5,""],
+  ["EPI e Utilidades","MANG JARDIM TOPFLEX VERDE 1/2\"","VIQUA",3.8,""],
+  ["Iluminação","PAINEL LED SOB QUAD 24W 6,5K ALUM BR","AVANT",38,""],
+  ["Iluminação","PAINEL LED SOB QUAD 18W 6,5K ALUM BR","AVANT",25,""],
+  ["Iluminação","PAINEL LED SOB QUAD 12W 6,5K","TASCHIBRA",16,""],
+  ["Iluminação","PAINEL LED EMB QUAD 24W 6,5K","AVANT",36,""],
+  ["Iluminação","PAINEL LED EMB QUAD 12W 6,5K","TASCHIBRA",16,""],
+  ["Iluminação","PAINEL LED EMB QUAD 18W 6,5K","AVANT",22,""],
+  ["Iluminação","LAMP LED 9W BULBO 6.5K","ELGIN",3.49,""],
+  ["Iluminação","LAMP LED 40W BULBO 6,5K","ELGIN",20,""],
+  ["Iluminação","LAMP LED 30W 6,5K","AVANT",18,""],
+  ["Iluminação","LAMP LED 20W BULBO 6.5K","ELGIN",8,""],
+  ["Iluminação","LAMP LED 15W BULBO 6.5K","TRAMONTINA",7,""],
+  ["Iluminação","LAMP LED 12W 6,5K","AVANT",8,""],
+  ["Banheiro e Louças","TORN LAV BANC 1/4V CROM","REAL METAIS",135,""],
+  ["Banheiro e Louças","TORN LAV BANC 1/4V BLACK","REAL METAIS",235,""],
+  ["Banheiro e Louças","PAPELEIRA C/TAMPA INOX","REAL METAIS",23,""],
+  ["Banheiro e Louças","RALO CLICK 10X10 INOX","REAL METAIS",55,""],
+  ["Banheiro e Louças","KIT ACES BAN 5PÇ LUXO BLACK","REAL METAIS",350,""],
+  ["Banheiro e Louças","KIT ACES BAN 5PÇ JUNIOR","REAL METAIS",64,""],
+  ["Banheiro e Louças","KIT ACES BAN 5PÇ LUXO INOX","REAL METAIS",235,""],
+  ["Ferramentas","PARAFUS/FURAD GSR1000 SMART","BOSCH",489,""],
+  ["Ferramentas","PARAFUS/FURAD 18V GBS180","BOSCH",1050,""],
+  ["Ferramentas","PARAFUS/FURAD 12V 3/8\"","BLACK+DECKER",325,""],
+  ["Ferramentas","SERRA MARM GDC 1500W 127V","BOSCH",465,""],
+  ["Ferramentas","SERRA MARM 1300W 127V C/DISCO","VONDER",410,""],
+  ["EPI e Utilidades","COPO TERMICO 500ML AÇO INOX","BEER CUP",46,""],
+  ["EPI e Utilidades","BOTINA SEG. PREMIER MARROM N41","MARLUVAS",389,""],
+  ["EPI e Utilidades","BOTINA SEG. NOBUCK AZEITONA N40","REI DA BOT",175,""],
+  ["EPI e Utilidades","BOTINA SEG. BIQ. PVC N40","VULCAFLEX",95,""],
+  ["EPI e Utilidades","BOTINA INFANTIL COURO N25","BALDOINO",78,""],
+  ["EPI e Utilidades","BOTINA AMARRAR NOBUCK N40","KALA",130,""],
+  ["EPI e Utilidades","BOTINA AGRO NOBUCK CAFE N40","KALA",120,""],
+  ["Banheiro e Louças","VASO ACOP 6L SAVEIRO CZ PRATA","CELITE",535,""],
+  ["Banheiro e Louças","VASO ACOP 6L SAVEIRO PRETO","CELITE",599,""],
+  ["Banheiro e Louças","VASO ACOP 6L SAVEIRO BRANCO","CELITE",489,""],
+  ["Banheiro e Louças","VASO ACOP 3/6L KIT ELITE PRETO","CELITE",1900,""],
+  ["Banheiro e Louças","VASO ACOP 3/6L KIT ELITE BR","CELITE",1500,""],
+  ["Banheiro e Louças","ASSENTO SOFT BRANCO","ASTRA",38,""],
+  ["Banheiro e Louças","ASSENTO INFANTIL BRANCO","ASTRA",85,""],
+  ["Banheiro e Louças","ASSENTO ALMOFADA BRANCO","HERC",65,""],
+  ["Banheiro e Louças","ASSENTO ALMOFADA SLIM BRANCO","ASTRA",68,""],
+  ["Banheiro e Louças","ASSENTO ALMOFADA PRO BR","ASTRA",93,""],
+  ["Móveis de Aço","ARMARIO BAN AÇO AMEIXA 60 PRETO","COZIMAX",899,""],
+  ["Móveis de Aço","ARMARIO BAN AÇO AMEIXA 60 CINZA","COZIMAX",899,""],
+  ["Móveis de Aço","ARMARIO BAN AÇO AMEIXA 60 BRAN","COZIMAX",899,""],
+  ["Móveis de Aço","ARMARIO AEREO AÇO VENUS 1,20M BR","COZIMAX",530,""],
+  ["Móveis de Aço","ARMARIO AEREO AÇO JUPITER 1,60M PR","COZIMA",969,""],
+  ["Móveis de Aço","ARMARIO AEREO AÇO JUPITER 1,60M CZ","COZIMA",969,""],
+  ["Móveis de Aço","ARMARIO AEREO AÇO JUPITER 1,60M BR","COZIMA",969,""],
+  ["Móveis de Aço","ARMARIO AEREO AÇO JUPITER 1,50M PR","COZIMA",915,""],
+  ["Móveis de Aço","ARMARIO AEREO AÇO JUPITER 1,50M CZ","COZIMA",915,""],
+  ["Móveis de Aço","ARMARIO AEREO AÇO JUPITER 1,50M BR","COZIMA",915,""],
+  ["Móveis de Aço","ARMARIO AEREO AÇO JUPITER 1,40M PR","COZIMA",890,""],
+  ["Móveis de Aço","ARMARIO AEREO AÇO JUPITER 1,40M CZ","COZIMA",890,""],
+  ["Móveis de Aço","ARMARIO AEREO AÇO JUPITER 1,40M BR","COZIMA",890,""],
+  ["Móveis de Aço","ARMARIO AEREO AÇO JUPITER 1,20M PR","COZIMA",675,
